@@ -41,3 +41,14 @@ jobs:
           files: dist/*
           generate_release_notes: true
           fail_on_unmatched_files: true
+          append_body: true
+          body: |
+            ### 安装
+
+            ```bash
+            pip install ds2api-*-py3-none-any.whl     # 从下面 Assets 下载后
+            # 或
+            pip install ds2api-*.tar.gz
+            ```
+
+            第一个 release 没有上一个 tag 可比，自动生成的变更列表会是空的；从 `v0.1.0` 之后每个版本都会带提交列表。
